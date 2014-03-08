@@ -1,1 +1,0 @@
-The [complete list of middleware compatible with EmberSimpleAuth's OAuth 2.0 authenticator can be found here](https://github.com/simplabs/ember-simple-auth/wiki/_pages).
