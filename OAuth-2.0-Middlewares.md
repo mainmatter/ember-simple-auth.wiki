@@ -1,4 +1,4 @@
-Middlewares that are compatible with EmberSimpleAuth's OAuth 2.0 authneticator:
+Middlewares that are compatible with EmberSimpleAuth's OAuth 2.0 authenticator:
 
 ##### Ruby
 
