@@ -61,5 +61,28 @@ Ember.Route.reopenClass(SecureDefaultRouteFactory);
 export default Ember.Route.extend(ApplicationRouteMixin);
 ```
 
+## Applying UnauthenticatedRouteMixin
+
+```js
+// Contents of a relevant route.js file:
+import Ember from 'ember';
+import UnauthenticatedRouteMixin from 'simple-auth/mixins/unauthenticated-route-mixin';
+
+export default Ember.Route.extend(UnauthenticatedRouteMixin);
+```
+
+## Applying OpenRouteMixin
+
+```js
+// Contents of a relevant route.js file:
+import Ember from 'ember';
+import OpenRouteMixin from '../../mixins/open-route-mixin';
+
+// Make route available to both authenticated and non-authenticated users:
+export default Ember.Route.extend(OpenRouteMixin);
+```
+
+## Discussion & Alternative Approaches
+
 For alternative approaches and discussion on defaulting to authentication-required routes review [issue 578](https://github.com/simplabs/ember-simple-auth/issues/578).
 
