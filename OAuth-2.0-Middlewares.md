@@ -1,7 +1,8 @@
 Middlewares that are compatible with EmberSimpleAuth's OAuth 2.0 authenticator:
 
-##### Ruby
+##### Ruby/Rails
 
+* Rails API Auth: https://github.com/simplabs/rails_api_auth
 * rack-oauth2: https://github.com/nov/rack-oauth2
 * doorkeeper: https://github.com/applicake/doorkeeper
 * Rails app template: https://github.com/bazzel/rails-templates/blob/master/ember-simple-auth.rb
