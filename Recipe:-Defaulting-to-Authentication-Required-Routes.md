@@ -23,9 +23,9 @@ export default Ember.Mixin.create({
 
 import Ember from 'ember';
 
-import ApplicationRouteMixin from 'simple-auth/mixins/application-route-mixin';
-import AuthenticatedRouteMixin from 'simple-auth/mixins/authenticated-route-mixin';
-import UnauthenticatedRouteMixin from 'simple-auth/mixins/unauthenticated-route-mixin';
+import ApplicationRouteMixin from 'ember-simple-auth/mixins/application-route-mixin';
+import AuthenticatedRouteMixin from 'ember-simple-auth/mixins/authenticated-route-mixin';
+import UnauthenticatedRouteMixin from 'ember-simple-auth/mixins/unauthenticated-route-mixin';
 import OpenRouteMixin from './open-route-mixin';
 
 export default Ember.Mixin.create({
