@@ -66,7 +66,7 @@ export default Ember.Route.extend(ApplicationRouteMixin);
 ```js
 // Contents of a relevant route.js file:
 import Ember from 'ember';
-import UnauthenticatedRouteMixin from 'simple-auth/mixins/unauthenticated-route-mixin';
+import UnauthenticatedRouteMixin from 'ember-simple-auth/mixins/unauthenticated-route-mixin';
 
 // Make route available *only* to non-logged-in users:
 export default Ember.Route.extend(UnauthenticatedRouteMixin);
