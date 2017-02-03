@@ -54,7 +54,7 @@ export default Ember.Mixin.create({
 
 import Ember from 'ember';
 import SecureDefaultRouteFactory from '../mixins/secure-default-route-factory';
-import ApplicationRouteMixin from 'simple-auth/mixins/application-route-mixin';
+import ApplicationRouteMixin from 'ember-simple-auth/mixins/application-route-mixin';
 
 Ember.Route.reopenClass(SecureDefaultRouteFactory);
 
